@@ -1,0 +1,13 @@
+[project]
+name = "KeithleyInstruments"
+version = "0.0.0.1"
+authors = [
+  { name="Lars Jelschen", email="mail@lars-jelschen.de" },
+]
+description = "Python functions to control a Keithley PM6485"
+requires-python = ">=3.7"
+
+dependencies = [
+    "numpy",
+    "matplotlib"
+]
